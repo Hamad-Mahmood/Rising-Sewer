@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://be0hwpvo7kd4x"]
+
+[ext_resource type="Script" uid="uid://nhewlmylj2q3" path="res://area_2d_3.gd" id="1_fdccm"]
+[ext_resource type="Texture2D" uid="uid://bex5c2ci61x8m" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_1.png" id="2_siupl"]
+[ext_resource type="Texture2D" uid="uid://cmr8ycwpyv2mk" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_2.png" id="3_axb4l"]
+[ext_resource type="Texture2D" uid="uid://cx5veidfxn6gm" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_3.png" id="4_oltc2"]
+[ext_resource type="Texture2D" uid="uid://r15tx4mrgwu" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_4.png" id="5_ok5sj"]
+[ext_resource type="Texture2D" uid="uid://jechbp5c461s" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_5.png" id="6_5w3ta"]
+[ext_resource type="Texture2D" uid="uid://xe4q07e3dtej" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_6.png" id="7_tfgdc"]
+[ext_resource type="Texture2D" uid="uid://ci52fcdpjwtse" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_7.png" id="8_40hwm"]
+[ext_resource type="Texture2D" uid="uid://dw7lc1p6n3c7p" path="res://Pixel fire asset pack v1.2/Pixel Fire Asset Pack Floored/fire asset yellow floored/Group 4 - 5/Group 4 - 5_8.png" id="9_helum"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v7pov"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_siupl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_axb4l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_oltc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ok5sj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_5w3ta")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tfgdc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_40hwm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_helum")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0nu0"]
+size = Vector2(37, 58)
+
+[node name="tall fire" type="Area2D" unique_id=303350066]
+script = ExtResource("1_fdccm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1474208772]
+position = Vector2(17.5, -519.5)
+scale = Vector2(1.53125, 2.6562507)
+sprite_frames = SubResource("SpriteFrames_v7pov")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=419911991]
+position = Vector2(17.5, -506)
+shape = SubResource("RectangleShape2D_i0nu0")

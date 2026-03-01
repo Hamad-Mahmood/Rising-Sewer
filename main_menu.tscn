@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://yct7wpa2ixwe"]
+
+[ext_resource type="Script" uid="uid://wnibtqun2pej" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="Control" type="Control" unique_id=303714915]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_06t4h")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1368028729]
+layout_mode = 0
+offset_left = 378.0
+offset_top = 247.0
+offset_right = 787.0
+offset_bottom = 365.0
+
+[node name="Rising Sewer" type="VBoxContainer" parent="CenterContainer" unique_id=941447881]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/Rising Sewer" unique_id=178814803]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_font_sizes/font_size = 60
+text = "RISING SEWERS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="CenterContainer/Rising Sewer" unique_id=1159175849]
+layout_mode = 2
+text = "Start Game"
+
+[connection signal="pressed" from="CenterContainer/Rising Sewer/Button" to="." method="_on_button_pressed"]

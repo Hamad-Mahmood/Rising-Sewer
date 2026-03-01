@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bi4t6h6tvgm7l"]
+
+[ext_resource type="Texture2D" uid="uid://cxca4xfjvtb1p" path="res://door4.png" id="1_0r486"]
+[ext_resource type="Script" uid="uid://cegh8giveabv2" path="res://portal.gd" id="1_ef3v5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ef3v5"]
+size = Vector2(64.75, 124)
+
+[node name="Portal" type="Area2D" unique_id=133695000]
+script = ExtResource("1_ef3v5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1020270614]
+position = Vector2(137, 7)
+texture = ExtResource("1_0r486")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=171070683]
+position = Vector2(135, 9)
+shape = SubResource("RectangleShape2D_ef3v5")
+
+[node name="DestinationPoint" type="Marker2D" parent="." unique_id=558444721]
+position = Vector2(60, -203)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

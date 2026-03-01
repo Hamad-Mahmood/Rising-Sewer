@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dkr86ev8s7yuc"]
+
+[ext_resource type="Texture2D" uid="uid://bxoewsvh5aao" path="res://barrel.png" id="1_h3fk8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a31is"]
+size = Vector2(20.322582, 26.095678)
+
+[node name="tall barell1" type="Sprite2D" unique_id=1956216154]
+scale = Vector2(1.4531249, 2.156251)
+texture = ExtResource("1_h3fk8")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=199948606]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1447221563]
+position = Vector2(0.33333588, -1.0970764)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_a31is")

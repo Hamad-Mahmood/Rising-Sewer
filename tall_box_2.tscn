@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bx42fs44wqwir"]
+
+[ext_resource type="Texture2D" uid="uid://damr7tm1hpru2" path="res://box.png" id="1_osjin"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ne6l"]
+size = Vector2(23.479294, 19.962234)
+
+[node name="tall box 2" type="Sprite2D" unique_id=489903610]
+scale = Vector2(1.3203123, 1.6562505)
+texture = ExtResource("1_osjin")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=422360766]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1436456001]
+position = Vector2(0.4733734, 0.018859863)
+shape = SubResource("RectangleShape2D_7ne6l")
